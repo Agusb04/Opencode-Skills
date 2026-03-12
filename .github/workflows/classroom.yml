@@ -1,0 +1,87 @@
+name: GitHub Classroom Workflow
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  checks: write
+  actions: read
+  contents: read
+
+jobs:
+  autograding:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Required files and directories
+        id: required-files
+        uses: classroom-resources/autograding-command-grader@v1
+        with:
+          test-name: "Required files and directories"
+          command: "bash .github/classroom/check_required_files.sh"
+          timeout: 2
+          max-score: 10
+
+      - name: Forbidden admin-only files absent
+        id: forbidden-files
+        uses: classroom-resources/autograding-command-grader@v1
+        with:
+          test-name: "Forbidden admin-only files absent"
+          command: "bash .github/classroom/check_forbidden_files.sh"
+          timeout: 2
+          max-score: 10
+
+      - name: AGENTS contract
+        id: agents-contract
+        uses: classroom-resources/autograding-command-grader@v1
+        with:
+          test-name: "AGENTS contract"
+          command: "bash .github/classroom/check_agents_contract.sh"
+          timeout: 2
+          max-score: 10
+
+      - name: Feedback PR guidance
+        id: feedback-guidance
+        uses: classroom-resources/autograding-command-grader@v1
+        with:
+          test-name: "Feedback PR guidance"
+          command: "bash .github/classroom/check_feedback_guidance.sh"
+          timeout: 2
+          max-score: 10
+
+      - name: OpenCode summary output
+        id: opencode-summary
+        uses: classroom-resources/autograding-io-grader@v1
+        with:
+          test-name: "OpenCode summary output"
+          command: "python3 .github/classroom/emit_opencode_summary.py"
+          expected-output: |
+            model=litellm/free-pool
+            base_url=https://litellm.ta046-fiuba.ar
+          comparison-method: exact
+          timeout: 2
+          max-score: 10
+
+      - name: OpenCode configuration checks
+        id: opencode-config
+        uses: classroom-resources/autograding-command-grader@v1
+        with:
+          test-name: "OpenCode configuration checks"
+          command: "python3 .github/classroom/check_opencode_config.py"
+          timeout: 2
+          max-score: 10
+
+      - name: Autograding Reporter
+        uses: github-education-resources/autograding-grading-reporter@v1
+        env:
+          REQUIRED-FILES_RESULTS: "${{ steps.required-files.outputs.result }}"
+          FORBIDDEN-FILES_RESULTS: "${{ steps.forbidden-files.outputs.result }}"
+          AGENTS-CONTRACT_RESULTS: "${{ steps.agents-contract.outputs.result }}"
+          FEEDBACK-GUIDANCE_RESULTS: "${{ steps.feedback-guidance.outputs.result }}"
+          OPENCODE-SUMMARY_RESULTS: "${{ steps.opencode-summary.outputs.result }}"
+          OPENCODE-CONFIG_RESULTS: "${{ steps.opencode-config.outputs.result }}"
+        with:
+          runners: required-files,forbidden-files,agents-contract,feedback-guidance,opencode-summary,opencode-config
