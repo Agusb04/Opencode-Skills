@@ -16,6 +16,15 @@ En esta actividad vas a:
 - No modifiques `AGENTS.md`, `opencode.json`, `actividades/` ni `.github/`.
 - Trabaja solamente en `.opencode/skills/` y `entregas/`.
 
+## Entrega y operatoria minima del repo
+
+- Trabaja en una rama llamada `actividad-01`.
+- Abri un pull request `actividad-01 -> main` con titulo `actividad-01`.
+- No trabajes directamente sobre `main`.
+- Cuando termines, mergea tu propio PR `actividad-01` a `main`.
+- No cierres el pull request `Feedback`; ese PR queda abierto durante toda la cursada.
+- Para esta actividad, la entrega valida es el contenido que quede mergeado en `main` a traves del PR `actividad-01`.
+
 ## Referencias
 
 - OpenCode docs: [https://opencode.ai/docs/](https://opencode.ai/docs/)
