@@ -8,3 +8,7 @@ Cada actividad debe indicar:
 - archivos a crear o modificar;
 - evidencia esperada;
 - criterio de revision.
+
+## Actividades publicadas
+
+- `01-opencode-y-skills-iniciales.md`

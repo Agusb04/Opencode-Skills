@@ -74,6 +74,42 @@ jobs:
           timeout: 2
           max-score: 10
 
+      - name: Skill armar-minuta
+        id: skill-armar-minuta
+        uses: classroom-resources/autograding-command-grader@v1
+        with:
+          test-name: "Skill armar-minuta"
+          command: "python3 .github/classroom/check_skill_file.py .opencode/skills/armar-minuta/SKILL.md armar-minuta entregas/minutas/ meet- decisiones pendientes"
+          timeout: 2
+          max-score: 10
+
+      - name: Skill preparar-entrevista
+        id: skill-preparar-entrevista
+        uses: classroom-resources/autograding-command-grader@v1
+        with:
+          test-name: "Skill preparar-entrevista"
+          command: "python3 .github/classroom/check_skill_file.py .opencode/skills/preparar-entrevista/SKILL.md preparar-entrevista entregas/entrevistas/ preguntas abiertas preguntas acotadas preguntas cerradas plan de entrevista"
+          timeout: 2
+          max-score: 10
+
+      - name: Activity 1 generated outputs
+        id: activity-01-outputs
+        uses: classroom-resources/autograding-command-grader@v1
+        with:
+          test-name: "Activity 1 generated outputs"
+          command: "python3 .github/classroom/check_activity_01_outputs.py"
+          timeout: 2
+          max-score: 10
+
+      - name: Activity 1 report
+        id: activity-01-report
+        uses: classroom-resources/autograding-command-grader@v1
+        with:
+          test-name: "Activity 1 report"
+          command: "bash .github/classroom/check_activity_01_report.sh"
+          timeout: 2
+          max-score: 10
+
       - name: Autograding Reporter
         uses: github-education-resources/autograding-grading-reporter@v1
         env:
@@ -83,5 +119,9 @@ jobs:
           FEEDBACK-GUIDANCE_RESULTS: "${{ steps.feedback-guidance.outputs.result }}"
           OPENCODE-SUMMARY_RESULTS: "${{ steps.opencode-summary.outputs.result }}"
           OPENCODE-CONFIG_RESULTS: "${{ steps.opencode-config.outputs.result }}"
+          SKILL-ARMAR-MINUTA_RESULTS: "${{ steps.skill-armar-minuta.outputs.result }}"
+          SKILL-PREPARAR-ENTREVISTA_RESULTS: "${{ steps.skill-preparar-entrevista.outputs.result }}"
+          ACTIVITY-01-OUTPUTS_RESULTS: "${{ steps.activity-01-outputs.outputs.result }}"
+          ACTIVITY-01-REPORT_RESULTS: "${{ steps.activity-01-report.outputs.result }}"
         with:
-          runners: required-files,forbidden-files,agents-contract,feedback-guidance,opencode-summary,opencode-config
+          runners: required-files,forbidden-files,agents-contract,feedback-guidance,opencode-summary,opencode-config,skill-armar-minuta,skill-preparar-entrevista,activity-01-outputs,activity-01-report
