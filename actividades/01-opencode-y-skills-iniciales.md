@@ -72,6 +72,9 @@ Usa este insumo para probarlo:
 
 - `actividades/insumos/2026-03-12-meeting-arranque-is1.md`
 
+Cada skill debe probarse como minimo con el insumo provisto por la catedra.
+Opcionalmente, podes agregar insumos propios para iterar y mejorar el skill.
+
 Entrega esperada:
 
 - un archivo en `entregas/minutas/` con la convencion pedida.
@@ -118,6 +121,9 @@ Usa este insumo para probarlo:
 
 - `actividades/insumos/caso-turnos-biblioteca.md`
 
+Cada skill debe probarse como minimo con el insumo provisto por la catedra.
+Opcionalmente, podes agregar insumos propios para iterar y mejorar el skill.
+
 Entrega esperada:
 
 - un archivo en `entregas/entrevistas/` con la convencion pedida.
@@ -143,6 +149,7 @@ Contenido esperado:
 - version de OpenCode instalada;
 - link a una sesion compartida;
 - breve descripcion de como probaste los dos skills;
+- si agregaste insumos propios, breve descripcion de que agregaste;
 - breve descripcion de que mejoraste despues de usarlos.
 
 ## Buenas practicas esperadas
