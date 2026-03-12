@@ -1,7 +1,7 @@
 .DS_Store
-.env
-.env.*
-!.env.example
+.litellm-api-key
+.litellm-api-key.*
+!.litellm-api-key.example
 __pycache__/
 *.pyc
 .opencode/session.json

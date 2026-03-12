@@ -6,7 +6,7 @@
       "name": "LiteLLM",
       "options": {
         "baseURL": "https://litellm.ta046-fiuba.ar",
-        "apiKey": "{env:LITELLM_API_KEY}"
+        "apiKey": "{file:.litellm-api-key}"
       },
       "models": {
         "free-pool": {

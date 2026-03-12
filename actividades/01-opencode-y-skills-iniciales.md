@@ -16,8 +16,9 @@ En esta actividad vas a:
 - No modifiques `AGENTS.md`, `opencode.json`, `actividades/` ni `.github/`.
 - Trabaja solamente en `.opencode/skills/` y `entregas/`.
 - Vas a recibir una API key personal de LiteLLM por email.
-- Copia `.env.example` a `.env` y configura ahi `LITELLM_API_KEY`.
-- No agregues `.env` al repositorio.
+- Copia `.litellm-api-key.example` a `.litellm-api-key` y pega ahi la API key recibida.
+- No agregues `.litellm-api-key` al repositorio.
+- OpenCode leerá esa clave desde el archivo `.litellm-api-key` configurado en `opencode.json`.
 
 ## Entrega y operatoria minima del repo
 

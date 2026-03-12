@@ -5,7 +5,7 @@ set -euo pipefail
 test -f README.md
 test -f AGENTS.md
 test -f opencode.json
-test -f .env.example
+test -f .litellm-api-key.example
 test -f actividades/README.md
 test -f entregas/README.md
 test -d .opencode/skills
