@@ -15,6 +15,9 @@ En esta actividad vas a:
 - Este repositorio ya viene configurado. No ejecutes `/init`.
 - No modifiques `AGENTS.md`, `opencode.json`, `actividades/` ni `.github/`.
 - Trabaja solamente en `.opencode/skills/` y `entregas/`.
+- Vas a recibir una API key personal de LiteLLM por email.
+- Copia `.env.example` a `.env` y configura ahi `LITELLM_API_KEY`.
+- No agregues `.env` al repositorio.
 
 ## Entrega y operatoria minima del repo
 
@@ -23,7 +26,11 @@ En esta actividad vas a:
 - No trabajes directamente sobre `main`.
 - Cuando termines, mergea tu propio PR `actividad-01` a `main`.
 - No cierres el pull request `Feedback`; ese PR queda abierto durante toda la cursada.
+- Fecha limite: lunes 23 de marzo de 2026 a las 12:00 ART.
 - Para esta actividad, la entrega valida es el contenido que quede mergeado en `main` a traves del PR `actividad-01`.
+- Se toma como valida la fecha y hora del ultimo push recibido por GitHub para el ultimo commit que luego quede mergeado en `main` a traves del PR `actividad-01`.
+- Antes de hacer push, ejecuta `./scripts/preflight-actividad-01.sh`.
+- No uses push como mecanismo de prueba del pipeline.
 
 ## Referencias
 

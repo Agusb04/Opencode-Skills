@@ -8,9 +8,11 @@ Cada estudiante trabaja durante toda la cursada sobre su propio repositorio deri
 
 - `AGENTS.md`: instrucciones fijas de la catedra para trabajar en este repositorio.
 - `opencode.json`: configuracion comun de OpenCode para la materia.
+- `.env.example`: plantilla local para configurar la API key personal de LiteLLM.
 - `actividades/`: enunciados y material publicado por la catedra.
 - `entregas/`: evidencia entregada por cada estudiante.
 - `.opencode/skills/`: skills creados por el estudiante para reutilizar en otras actividades.
+- `scripts/preflight-actividad-01.sh`: validacion local recomendada antes de hacer push.
 - `.github/workflows/`: validaciones automaticas del repositorio.
 
 ## Regla de trabajo
@@ -22,8 +24,10 @@ Los estudiantes trabajan principalmente en `entregas/` y `.opencode/skills/`.
 ## Convencion general
 
 - No ejecutar `/init`: este repositorio ya viene inicializado por la catedra.
+- Copia `.env.example` a `.env` y carga ahi tu `LITELLM_API_KEY`. No subas `.env` al repositorio.
 - Cada actividad publicada en `actividades/` define su evidencia esperada en `entregas/`.
 - Los skills de estudiantes deben vivir en `.opencode/skills/<nombre-del-skill>/SKILL.md`.
+- Antes de hacer push, ejecuta el script de preflight que indique la actividad.
 
 ## Feedback
 
