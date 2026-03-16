@@ -2,36 +2,36 @@
 
 Repositorio base para la assignment individual `actividades` de GitHub Classroom.
 
-Cada estudiante trabaja durante toda la cursada sobre su propio repositorio derivado de este template. La catedra publica enunciados y actualizaciones desde este repositorio base; los estudiantes entregan evidencia y construyen skills reutilizables sobre su copia.
+Cada estudiante trabaja durante toda la cursada sobre su propio repositorio derivado de este repositorio base. Los docentes publican enunciados y actualizaciones desde este repositorio base; los estudiantes entregan evidencia y construyen skills reutilizables sobre su copia.
 
 ## Estructura
 
-- `AGENTS.md`: instrucciones fijas de la catedra para trabajar en este repositorio.
-- `opencode.json`: configuracion comun de OpenCode para la materia.
-- `.litellm-api-key.example`: plantilla local para configurar la API key personal de LiteLLM.
-- `actividades/`: enunciados y material publicado por la catedra.
+- `AGENTS.md`: instrucciones fijas de los docentes para trabajar en este repositorio.
+- `opencode.json`: configuracion común de OpenCode para el curso.
+- `.litellm-api-key.example`: plantilla local para configurar la API key personal de LiteLLM para cada estudiante.
+- `actividades/`: enunciados y material publicado por los docentes.
 - `entregas/`: evidencia entregada por cada estudiante.
-- `.opencode/skills/`: skills creados por el estudiante para reutilizar en otras actividades.
+- `.opencode/skills/`: skills creados por cada estudiante para reutilizar en otras actividades.
 - `scripts/preflight-actividad-01.sh`: validacion local recomendada antes de hacer push.
 - `.github/workflows/`: validaciones automaticas del repositorio.
 
 ## Regla de trabajo
 
-La catedra controla el contenido de `AGENTS.md`, `opencode.json`, `actividades/` y `.github/`.
+Los docentes controlan el contenido de `AGENTS.md`, `opencode.json`, `actividades/` y `.github/`.
 
-Los estudiantes trabajan principalmente en `entregas/` y `.opencode/skills/`.
+Cada estudiante trabaja principalmente en `entregas/` y `.opencode/skills/`.
 
 ## Convencion general
 
-- No ejecutar `/init`: este repositorio ya viene inicializado por la catedra.
-- Copia `.litellm-api-key.example` a `.litellm-api-key` y pega ahi tu API key personal de LiteLLM.
+- No ejecutar el comando `/init`: este repositorio ya viene inicializado.
+- Copia `.litellm-api-key.example` a `.litellm-api-key` y pega ahi tu API key personal de LiteLLM que se envió por correo electrónico.
 - No subas `.litellm-api-key` al repositorio.
 - Cada actividad publicada en `actividades/` define su evidencia esperada en `entregas/`.
-- Los skills de estudiantes deben vivir en `.opencode/skills/<nombre-del-skill>/SKILL.md`.
+- Los skills de cada estudiantee deben vivir en `.opencode/skills/<nombre-del-skill>/SKILL.md`.
 - Antes de hacer push, ejecuta el script de preflight que indique la actividad.
 
 ## Feedback
 
-GitHub Classroom crea un pull request especial titulado `Feedback` para que la catedra deje comentarios sobre el trabajo.
+GitHub Classroom crea un pull request especial titulado `Feedback` para que los docentes dejen comentarios sobre el trabajo y las entregas.
 
-Ese pull request no debe cerrarse. En repositorios recien creados suele aparecer como `#1`, pero la referencia estable es su titulo: `Feedback`.
+Ese pull request no debe cerrarse. En repositorios recien creados suele aparecer como `#1`, pero la referencia estable es el titulo del PR: `Feedback`.
