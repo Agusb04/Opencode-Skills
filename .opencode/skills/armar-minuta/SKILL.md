@@ -1,7 +1,6 @@
 ---
 name: armar-minuta
-description: Usar este skill siempre que el usuario quiera transformar notas desordenadas, apuntes o transcripciones de una reunion en una minuta estructurada, clara y reusable.
-trigger: Activar ante frases como "Pasá esto en limpio", "resumí la reunion", "hacé la minuta", o cualquier contenido que represente notas de reunión sueltas, frases sueltas o texto no estructurado que aparenta ser contenido de una reunión.
+description: Usar este skill siempre que el usuario quiera transformar notas desordenadas, apuntes o transcripciones de una reunion en una minuta estructurada, clara y reusable.Activar ante frases como "Pasá esto en limpio", "resumí la reunion", "hacé la minuta", o cualquier contenido que represente notas de reunión sueltas, frases sueltas o texto no estructurado que aparenta ser contenido de una reunión.
 ---
 
 ## Objetivo

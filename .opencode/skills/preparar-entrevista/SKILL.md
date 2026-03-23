@@ -1,7 +1,6 @@
 ---
 name: preparar-entrevista
-description: Preparar entrevistas estructuradas para usuarios o stakeholders, enofacadas en descubrir necesidades reales y validar hipotesis de negocio.
-trigger: Activar ante frases como "Armarme una entrevista", "Que preguntas puedo hacer a tal usuario o negocio", "En base a esta informacion armame una entrevista", "Con estos datos prepara la entrevista" o cuando el usuario provee informacion (Notas, documentos, requirements) y solicita preparar entrevista
+description: Preparar entrevistas estructuradas para usuarios o stakeholders, enofacadas en descubrir necesidades reales y validar hipotesis de negocio.Activar ante frases como "Armarme una entrevista", "Que preguntas puedo hacer a tal usuario o negocio", "En base a esta informacion armame una entrevista", "Con estos datos prepara la entrevista" o cuando el usuario provee informacion (Notas, documentos, requirements) y solicita preparar entrevista
 ---
 
 ## Objetivo

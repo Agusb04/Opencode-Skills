@@ -15,7 +15,7 @@ Se crearon los siguientes skills:
 
 ---
 
-## Sesión compartida
+## Sesion compartida
 - **Link:**
 - https://opncd.ai/share/mddcr2kq 
 - https://opncd.ai/share/ifv3itVB
@@ -23,6 +23,7 @@ Se crearon los siguientes skills:
 ---
 
 ## Iteraciones realizadas
+- Realize varias pruebas usando las sesiones de arriba, y por mi cuenta usando modelos gratuitos que incluian opencode
 
 ### Pruebas realizadas
 - Se probó el skill `armar-minuta` utilizando notas desordenadas simulando una reunión, incluyendo decisiones, tareas y comentarios informales a partir del insumo brindado por la catedra, testeando distintos modelos gratis para verificar el output. Probe distintas formas de pedirle que use el skill a ver si mi trigger cubria la mayoria de casos.
