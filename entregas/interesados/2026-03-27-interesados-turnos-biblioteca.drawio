@@ -1,0 +1,67 @@
+<mxfile host="app.diagrams.net" modified="2026-03-27T00:00:00.000Z" agent="OpenCode" version="1.0.0" type="device">
+  <diagram name="Onion Model - Turnos Biblioteca" id="onion-model">
+    <mxGraphModel dx="1200" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="900" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <!-- Wider Environment Circle (Outer) -->
+        <mxCell id="wider-env-circle" value="" style="ellipse;html=1;shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#E8F4F8;strokeColor=#4A90E2;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="50" y="50" width="800" height="800" as="geometry"/>
+        </mxCell>
+        <!-- Containing System Circle (Middle) -->
+        <mxCell id="containing-sys-circle" value="" style="ellipse;html=1;shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#D5E8F7;strokeColor=#2E5C8A;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="200" y="200" width="500" height="500" as="geometry"/>
+        </mxCell>
+        <!-- Our System Circle (Inner) -->
+        <mxCell id="our-sys-circle" value="" style="ellipse;html=1;shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#B3D9E8;strokeColor=#1B3A52;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="350" y="350" width="200" height="200" as="geometry"/>
+        </mxCell>
+        <!-- System Center -->
+        <mxCell id="system-center" value="Sistema de&#10;Turnos y Prestamos&#10;Biblioteca" style="ellipse;html=1;shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=3;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="425" y="425" width="50" height="50" as="geometry"/>
+        </mxCell>
+        <!-- Labels for circles -->
+        <mxCell id="wider-label" value="WIDER ENVIRONMENT" style="text;html=1;align=center;verticalAlign=top;fontSize=12;fontStyle=1;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="60" y="60" width="150" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="containing-label" value="CONTAINING SYSTEM" style="text;html=1;align=center;verticalAlign=top;fontSize=12;fontStyle=1;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="220" y="210" width="150" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="our-label" value="OUR SYSTEM" style="text;html=1;align=center;verticalAlign=top;fontSize=12;fontStyle=1;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="370" y="360" width="100" height="20" as="geometry"/>
+        </mxCell>
+        <!-- Wider Environment Actors -->
+        <mxCell id="e5" value="E5: Direccion de facultad" style="rounded=1;html=1;whiteSpace=wrap;fontSize=10;fillColor=#FFF9E6;strokeColor=#F0AD4E;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="100" width="120" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="e6" value="E6: Calendario academico&#10;(Semanas de parciales)" style="rounded=1;html=1;whiteSpace=wrap;fontSize=10;fillColor=#FFF9E6;strokeColor=#F0AD4E;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="750" y="380" width="120" height="50" as="geometry"/>
+        </mxCell>
+        <!-- Containing System Actors -->
+        <mxCell id="e3" value="E3: Estudiantes/Usuarios" style="rounded=1;html=1;whiteSpace=wrap;fontSize=10;fillColor=#D9F2D9;strokeColor=#5CB85C;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="220" y="280" width="110" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="e8" value="E8: Solicitante del dashboard" style="rounded=1;html=1;whiteSpace=wrap;fontSize=10;fillColor=#D9F2D9;strokeColor=#5CB85C;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="580" y="280" width="110" height="40" as="geometry"/>
+        </mxCell>
+        <!-- Our System Actors -->
+        <mxCell id="e1" value="E1: Personal de mostrador" style="rounded=1;html=1;whiteSpace=wrap;fontSize=10;fillColor=#FFE6E6;strokeColor=#D9534F;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="360" y="290" width="110" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="e2" value="E2: Coordinador/a biblioteca" style="rounded=1;html=1;whiteSpace=wrap;fontSize=10;fillColor=#FFE6E6;strokeColor=#D9534F;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="520" y="290" width="110" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="e4" value="E4: Sistema actual&#10;(planilla + correo)" style="rounded=1;html=1;whiteSpace=wrap;fontSize=9;fillColor=#FFE6E6;strokeColor=#D9534F;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="375" y="560" width="110" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="e7" value="E7: Personal de devoluciones" style="rounded=1;html=1;whiteSpace=wrap;fontSize=10;fillColor=#FFE6E6;strokeColor=#D9534F;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="520" y="560" width="110" height="40" as="geometry"/>
+        </mxCell>
+        <!-- Legend -->
+        <mxCell id="legend" value="Colores por estado&#10;Explícito (✓)  |  Inferido (△)" style="text;html=1;align=left;verticalAlign=top;fontSize=9;fillColor=#F5F5F5;strokeColor=#CCCCCC;strokeWidth=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="880" width="200" height="30" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
