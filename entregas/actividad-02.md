@@ -1,6 +1,6 @@
 # Actividad 01 - Evidencia
 
-## Entorno
+## Entorno de prueba
 - **Sistema operativo:** Linux mint 22.1
 - **Entorno de trabajo:** Terminal: Kitty, Shell: zsh, editor de texto: Nano 
 - **Versión de OpenCode:** 1.2.27
@@ -14,6 +14,9 @@ A partir de insumos desordenados, incompletos o ambiguos se organiza usando onio
 - ### modelar-historia-dominio
 ayuda a reconstruir un escenario de trabajo a partir de notas desordenadas y produce una historia de dominio clara, acotada y reutilizable.
 ---
+
+## Proveedores usados
+- Github copilot con Claude sonnet 4.5, claude haiku 4.5, claude opus 4.5
 
 ## Sesion compartida
 ### Modelos de Github Copilot
