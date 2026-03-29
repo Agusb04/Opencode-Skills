@@ -1,0 +1,14 @@
+@startuml
+actor "Bibliotecario/a" as bibliotecario
+rectangle "Nuestro Sistema" {
+  bibliotecario -- (Gestión de Prestamos)
+}
+rectangle "Sistema Contenedor" {
+  actor "Coordinación de Biblioteca"
+  actor "Estudiantes"
+}
+rectangle "Entorno Amplio" {
+  actor "Sistema de Planilla Compartida"
+  actor "Sistema de Correo Electrónico"
+}
+@enduml
