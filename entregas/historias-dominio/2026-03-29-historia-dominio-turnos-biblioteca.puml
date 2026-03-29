@@ -1,0 +1,11 @@
+@startuml
+actor Estudiante
+actor Bibliotecario
+entity "Sistema de Reservas" as Sistema
+
+Estudiante -> Sistema : Solicita un turno para reservar un libro
+Bibliotecario -> Sistema : Verifica disponibilidad del libro
+Sistema -> Bibliotecario : Confirma disponibilidad
+Bibliotecario -> Sistema : Registra solicitud
+Sistema -> Estudiante : Confirma reserva
+@enduml

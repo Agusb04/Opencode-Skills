@@ -24,14 +24,15 @@ ayuda a reconstruir un escenario de trabajo a partir de notas desordenadas y pro
 ### Modelo LiteLLM
 - https://opncd.ai/share/6Myn8dnq
 - https://opncd.ai/share/t2cnbRD1
+- https://opncd.ai/share/SF74LriF
 ---
 
 ## Iteraciones realizadas
 - Use varios modelos pertenecientes a Github copilot para ir haciendo pruebas y refinando cosas: Claude sonnet 4.5, Claude haiku 4.5
 
 ### Pruebas realizadas
-- Probe el skill mapear-interesados-onion con los insumos brindados por la catedra usando los modelos de github copilot con distintos formatos para los archivos, primero fue .puml y exportar a .svg. Luego probe .drawio a .svg para evitar tener que usar scripts de python o bajar dependencias para exportar la imagen
--
+- Probe el skill mapear-interesados-onion con los insumos brindados por la catedra usando los modelos de github copilot con distintos formatos para los archivos, primero fue .puml y exportar a .svg. Luego probe .drawio a .svg pero tuve que volver al formato .puml y exportar a .png para evitar problemas.
+
 ### Insumos utilizados
 - caso-turnos-biblioteca.md
 - entrevista-biblioteca-desgrabada.md
