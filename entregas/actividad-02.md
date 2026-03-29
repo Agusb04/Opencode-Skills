@@ -18,7 +18,7 @@ ayuda a reconstruir un escenario de trabajo a partir de notas desordenadas y pro
 ## Proveedores usados
 - Github copilot con Claude sonnet 4.5, claude haiku 4.5, claude opus 4.5
 
-## Sesion compartida
+## Sesión compartida
 ### Modelos de Github Copilot
 - https://opncd.ai/share/dfRku2NP
 - https://opncd.ai/share/iCh9ilnR
