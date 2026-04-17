@@ -1,0 +1,33 @@
+@startuml
+hide circle
+hide methods
+
+class Usuario {
+  nombre
+  documento
+}
+
+class Dia {
+  numero
+  nombre
+}
+
+class FranjaHoraria {
+  horaInicio
+  horaFin
+}
+
+class Turno {
+  estado
+}
+
+class Reserva {
+  fechaCreación
+}
+
+Usuario "1" -- "0..*" Reserva : realiza
+Reserva "1" -- "1" Turno : corresponde a
+Turno "*" -- "1" FranjaHoraria : ocurre en
+FranjaHoraria "*" -- "1" Dia : pertenece a
+
+@enduml
