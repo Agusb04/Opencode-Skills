@@ -1,53 +1,45 @@
 # Mapa de arquitectura a BDD
-
 ## Feature elegida
 
-- `HU-01`: Health del scaffold.
-- Fuente: `entregas/lab-bdd/src/test/resources/features/HU-01.feature`.
-
+- **HU-01**: Consultar turnos disponibles.
+- Fuente: `entregas/features/HU-01.feature`.
 ## Arquitectura de partida
 
-- El scaffold materializa una arquitectura simple por capas: `controller`, `service`, `domain` y `repository`.
-- La Actividad 5 pide explicitar responsabilidades por capa. Si en esa actividad se usaron otros nombres, la equivalencia debe quedar escrita antes de codificar.
-- La referencia documental sigue siendo `entregas/arquitectura/arquitectura-backend.md`, `entregas/arquitectura/adr-001-recorte-backend.md` y `entregas/arquitectura/c4-componentes.md`.
-
+- Capas del scaffold: `controller`, `service`, `domain` y `repository`.
+- Documentación base: `entregas/arquitectura/arquitectura-backend.md`, `entregas/arquitectura/adr-001-recorte-backend.md`, `entregas/arquitectura/c4-componentes.md`, `entregas/modelo-dominio/modelo-dominio-conceptual.md`.
+- Insumo narrativo base: `actividades/insumos/requisitos-biblioteca.md` y `actividades/insumos/caso-turnos-biblioteca.md`.
 ## Mapeo a codigo
 
 | Rol | Clase o paquete sugerido | Responsabilidad |
 | --- | --- | --- |
-| Controller | `ar.edu.fiuba.is1.labbdd.controller.HealthController` | expone el caso de uso por HTTP |
-| Service | `ar.edu.fiuba.is1.labbdd.service.HealthService` | valida la respuesta del repositorio y decide el estado final |
-| Domain | `ar.edu.fiuba.is1.labbdd.domain.HealthResponse` | representa la respuesta observable del endpoint |
-| Repository | `ar.edu.fiuba.is1.labbdd.repository.HealthRepository` | devuelve el estado base en memoria |
-
+| Controller | `ar.edu.fiuba.is1.labbdd.controller.TurnosController` | Expone endpoint `/turnos/{dia}`. |
+| Service | `ar.edu.fiuba.is1.labbdd.service.TurnosService` | Obtiene agenda del repositorio. |
+| Domain | `ar.edu.fiuba.is1.labbdd.domain.AgendaDia`, `ar.edu.fiuba.is1.labbdd.domain.FranjaHorario` | Modelo de agenda y franja horaria. |
+| Repository | `ar.edu.fiuba.is1.labbdd.repository.TurnosRepository` | Datos en memoria de agendas por día. |
 ## Archivos creados
 
-- `src/main/java/ar/edu/fiuba/is1/labbdd/LabBddApplication.java`
-- `src/main/java/ar/edu/fiuba/is1/labbdd/controller/HealthController.java`
-- `src/main/java/ar/edu/fiuba/is1/labbdd/domain/HealthResponse.java`
-- `src/main/java/ar/edu/fiuba/is1/labbdd/repository/HealthRepository.java`
-- `src/main/java/ar/edu/fiuba/is1/labbdd/service/HealthService.java`
-- `src/test/java/ar/edu/fiuba/is1/labbdd/bdd/CucumberIT.java`
-- `src/test/java/ar/edu/fiuba/is1/labbdd/bdd/CucumberSpringConfiguration.java`
-- `src/test/java/ar/edu/fiuba/is1/labbdd/bdd/HealthSteps.java`
-- `src/test/java/ar/edu/fiuba/is1/labbdd/service/HealthServiceTest.java`
-
+- `entregas/lab-bdd/src/main/java/ar/edu/fiuba/is1/labbdd/controller/TurnosController.java`
+- `entregas/lab-bdd/src/main/java/ar/edu/fiuba/is1/labbdd/service/TurnosService.java`
+- `entregas/lab-bdd/src/main/java/ar/edu/fiuba/is1/labbdd/domain/AgendaDia.java`
+- `entregas/lab-bdd/src/main/java/ar/edu/fiuba/is1/labbdd/domain/FranjaHorario.java`
+- `entregas/lab-bdd/src/main/java/ar/edu/fiuba/is1/labbdd/repository/TurnosRepository.java`
+- `entregas/lab-bdd/src/test/resources/features/HU-01.feature`
+- `entregas/lab-bdd/src/test/java/ar/edu/fiuba/is1/labbdd/bdd/TurnosSteps.java`
+- `entregas/lab-bdd/src/test/java/ar/edu/fiuba/is1/labbdd/service/TurnosServiceTest.java`
 ## Secuencia de implementacion
 
-1. Levantar el scaffold y verificar que `./gradlew check` funciona sin tocar el setup tecnico.
-2. Elegir una sola `HU-*.feature` priorizada del backlog y reemplazar la demo por esa historia.
-3. Ajustar `controller`, `service`, `domain` y `repository` para materializar la arquitectura de la Actividad 5.
-4. Completar los step definitions en español para el flujo observable.
-5. Agregar o ajustar un test unitario aislado para una regla interna de `service` o `domain`.
-
+1. Copiar feature HU-01 a `entregas/lab-bdd/src/test/resources/features`.
+2. Implementar dominio (`AgendaDia`, `FranjaHorario`).
+3. Implementar `TurnosRepository` con datos de ejemplo.
+4. Implementar `TurnosService` y `TurnosController`.
+5. Crear step definitions en español.
+6. Añadir test unitario de servicio.
+7. Ejecutar `./gradlew check` desde `entregas/lab-bdd/` y corregir fallos.
 ## Steps y tests
 
-- Cucumber valida el comportamiento observable del endpoint REST y la integración del scaffold.
-- El test unitario valida una regla interna de negocio o de validación dentro de `service` o `domain`.
-- No deben duplicar exactamente el mismo check: el escenario BDD mira el flujo completo y el unit test mira la regla aislada.
-
+- Cucumber valida flujo completo del endpoint REST en memoria, sin levantar servidor externo.
+- JUnit test unitario verifica lógica del servicio y repositorio.
 ## Riesgos y dudas
 
-- Si la arquitectura elegida en la Actividad 5 no usa estos nombres, escribir primero la equivalencia y luego el mapeo a clases.
-- No mezclar dos historias en el mismo lab.
-- Si una regla no se puede aislar en el controller, moverla a `service` o `domain` antes de testearla.
+- No usar RestTemplate ni llamadas a servidor externo en los steps; inyectar el Service directamente.
+- Si la arquitectura de la Actividad 5 usa nombres distintos, documentar equivalencias antes de codificar.
