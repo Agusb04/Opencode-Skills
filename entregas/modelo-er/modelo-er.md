@@ -25,7 +25,7 @@ Cubre la gestión de turnos de biblioteca según las historias HU-01, HU-02 y HU
 |---|---|---|---|
 | Usuario | Entidad fuerte | caso-turnos-biblioteca.md / HU-01, HU-02, HU-03 | Tiene identidad propia (nombre, documento) y el sistema necesita recordar quién hizo cada reserva |
 | Dia | Entidad fuerte | modelo-dominio-conceptual.puml / HU-01 | Tiene atributos propios (numero, nombre) y agrupa franjas horarias |
-| FranjaHoraria | Entidad fuerte | modelo-dominio-conceptual.puml / HU-01 | Define el intervalo de tiempo de un turno; tiene horaInicio y horaFin persistentes |
+| FRANJAHORARIA | Entidad fuerte | modelo-dominio-conceptual.puml / HU-01 | Define el intervalo de tiempo de un turno; tiene horaInicio y horaFin persistentes |
 | Turno | Entidad fuerte | modelo-dominio-conceptual.puml / HU-01, HU-02, HU-03 | Representa la unidad reservable del sistema; tiene estado propio |
 | Reserva | Entidad asociativa | modelo-dominio-conceptual.puml / HU-02, HU-03 | Clase de asociación entre Usuario y Turno con atributo propio (fechaCreación) |
 
@@ -34,8 +34,8 @@ Cubre la gestión de turnos de biblioteca según las historias HU-01, HU-02 y HU
 |---|---|---|---|---|
 | Usuario | realiza | 1..* | Reserva | HU-02, HU-03 / caso-turnos-biblioteca.md |
 | Reserva | corresponde a | 1..1 | Turno | HU-02, HU-03 / modelo-dominio-conceptual.puml |
-| Turno | ocurre en | 0..* a 1 | FranjaHoraria | HU-01 / modelo-dominio-conceptual.puml |
-| FranjaHoraria | pertenece a | 0..* a 1 | Dia | HU-01 / modelo-dominio-conceptual.puml |
+| Turno | ocurre en | 0..* a 1 | FRANJAHORARIA | HU-01 / modelo-dominio-conceptual.puml |
+| FRANJAHORARIA | pertenece a | 0..* a 1 | Dia | HU-01 / modelo-dominio-conceptual.puml |
 
 ## Atributos y tipos
 | Entidad | Atributo | Tipo de dato | Clave | Evidencia visible |
@@ -46,10 +46,10 @@ Cubre la gestión de turnos de biblioteca según las historias HU-01, HU-02 y HU
 | Dia | idDia | int | PK | modelo-dominio-conceptual.puml |
 | Dia | numero | int | - | modelo-dominio-conceptual.puml / HU-01 |
 | Dia | nombre | string | - | modelo-dominio-conceptual.puml / HU-01 |
-| FranjaHoraria | idFranja | int | PK | modelo-dominio-conceptual.puml |
-| FranjaHoraria | idDia | int | FK | modelo-dominio-conceptual.puml |
-| FranjaHoraria | horaInicio | datetime | - | modelo-dominio-conceptual.puml / HU-01 |
-| FranjaHoraria | horaFin | datetime | - | modelo-dominio-conceptual.puml / HU-01 |
+| FRANJAHORARIA | idFranja | int | PK | modelo-dominio-conceptual.puml |
+| FRANJAHORARIA | idDia | int | FK | modelo-dominio-conceptual.puml |
+| FRANJAHORARIA | horaInicio | datetime | - | modelo-dominio-conceptual.puml / HU-01 |
+| FRANJAHORARIA | horaFin | datetime | - | modelo-dominio-conceptual.puml / HU-01 |
 | Turno | idTurno | int | PK | modelo-dominio-conceptual.puml |
 | Turno | idFranja | int | FK | modelo-dominio-conceptual.puml |
 | Turno | estado | string | - | requisitos-biblioteca.md / HU-01, HU-02, HU-03 |
@@ -91,7 +91,7 @@ erDiagram
     USUARIO ||--o{ RESERVA : "realiza"
     RESERVA ||--|| TURNO : "corresponde a"
     TURNO }o--|| FRANJAHORARIA : "ocurre en"
-    FRANJAHORORIA }o--|| DIA : "pertenece a"
+    FRANJAHORARIA }o--|| DIA : "pertenece a"
 ```
 
 ## Trazabilidad
@@ -115,4 +115,4 @@ erDiagram
 | 2 | USUARIO → RESERVA | ¿Hay límite de turnos por usuario? | sin límite / máximo N |
 | 3 | FRANJAHORARIA.horaInicio‑horaFin | Formato exacto de hora? | HH:MM / HH:MM:SS |
 | 4 | Reserva.idReserva | Tipo de identificador? | id (opaco) / string |
-| 5 | TURNO → FRANJAHORARIA → DIA | La fecha del turno no es un atributo directo de Turno sino que se deriva por la cadena Turno → FranjaHoraria → Día. Si el caso menciona turnos con fecha explícita, podría necesitarse un atributo date en Turno. Decisión pendiente de confirmar con evidencia. | atributo date en Turno / mantener cadena derivada |
+| 5 | TURNO → FRANJAHORARIA → DIA | La fecha del turno no es un atributo directo de Turno sino que se deriva por la cadena Turno → FRANJAHORARIA → Día. Si el caso menciona turnos con fecha explícita, podría necesitarse un atributo date en Turno. Decisión pendiente de confirmar con evidencia. | atributo date en Turno / mantener cadena derivada |
